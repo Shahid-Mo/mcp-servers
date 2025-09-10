@@ -1,0 +1,17 @@
+[project]
+name = "weather-mcp"
+version = "0.1.0"
+description = "MCP server for National Weather Service data"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.1",
+    "mcp[cli]>=1.13.1",
+    "shared-lib",
+]
+
+[project.scripts]
+weather = "weather.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

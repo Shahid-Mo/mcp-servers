@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "uv",
+      "args": ["run", "--directory", "/absolute/path/to/mcp-servers/weather", "weather"],
+      "env": {}
+    }
+  }
+}

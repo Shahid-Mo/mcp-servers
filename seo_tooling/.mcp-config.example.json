@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "seo": {
+      "command": "uv",
+      "args": ["run", "--directory", "/absolute/path/to/mcp-servers/seo_tooling", "seo"],
+      "env": {}
+    }
+  }
+}

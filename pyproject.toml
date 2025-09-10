@@ -1,0 +1,29 @@
+[project]
+name = "mcp-servers"
+version = "0.1.0"
+description = "A collection of MCP (Model Context Protocol) servers"
+readme = "README.md"
+requires-python = ">=3.12"
+
+[tool.uv.workspace]
+members = [
+    "shared_lib",
+    "weather",
+    "seo_tooling",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.0",
+    "pytest-asyncio>=0.21",
+    "ruff>=0.1.0",
+    "mypy>=1.5",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

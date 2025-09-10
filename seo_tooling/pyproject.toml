@@ -1,0 +1,18 @@
+[project]
+name = "seo-mcp"
+version = "0.1.0"
+description = "MCP server for SEO analysis tools"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.1",
+    "mcp[cli]>=1.13.1",
+    "beautifulsoup4>=4.12.0",
+    "shared-lib",
+]
+
+[project.scripts]
+seo = "seo_tooling.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
